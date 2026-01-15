@@ -1,1 +1,18 @@
-node_modules
+node_modules/
+
+# 打包产物（可在服务器/Cloudflare 上重新生成）
+dist/
+deployment/
+my_prompt_app/
+
+# 环境配置（如果以后有的话）
+.env
+
+# 日志文件
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# 系统生成的无关文件
+.DS_Store
